@@ -6,8 +6,8 @@ email: your-email@example.com
 description: >-
   A curated list of awesome things related to Django. Maintained by
   William Vincent and Jeff Triplett
-baseurl: ""
-url: "https://awesomedjango.org"
+baseurl: "/awesome-django"
+url: "https://gregagi.github.io"
 
 # Build settings
 markdown: kramdown
